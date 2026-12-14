@@ -1,0 +1,12 @@
+2026-12-13 09:00:01 INFO Application started successfully
+2026-12-13 09:00:05 INFO Database connection established
+2026-12-13 09:01:10 WARNING High memory usage detected
+2026-12-13 09:02:15 ERROR Failed to connect to external API
+2026-12-13 09:02:20 INFO Retrying API connection
+2026-12-13 09:03:25 ERROR Request timeout occurred
+2026-12-13 09:04:30 INFO Data processing started
+2026-12-13 09:05:35 ERROR Invalid data format received
+2026-12-13 09:06:40 WARNING Disk space running low
+2026-12-13 09:07:45 INFO Data processing completed
+2026-12-13 09:08:50 ERROR Database connection lost
+2026-12-13 09:09:55 INFO Application shutdown completed

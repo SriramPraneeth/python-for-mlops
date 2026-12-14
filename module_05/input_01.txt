@@ -1,0 +1,4 @@
+Python is a powerful language and Python is easy to learn.
+Python is used for data processing and machine learning.
+Data is important and Python makes data processing easy.
+Machine learning and data processing are important in MLOps.
