@@ -1,0 +1,13 @@
+2026-12-14 19:08:16,276 - INFO - Data pipeline started
+2026-12-14 19:08:16,277 - INFO -  File Successfully loaded
+2026-12-14 19:08:16,277 - WARNING - Rejected record {'employee_id': '104', 'name': 'Sneha', 'department': 'Finance', 'salary': ''}: salary is missing
+2026-12-14 19:08:16,277 - WARNING - Rejected record {'employee_id': '105', 'name': 'Vikram', 'department': 'HR', 'salary': 'abc'}: could not convert string to float: 'abc'
+2026-12-14 19:08:16,277 - WARNING - Rejected record {'employee_id': '106', 'name': '', 'department': 'IT', 'salary': '65000'}: name is missing
+2026-12-14 19:08:16,277 - WARNING - Rejected record {'employee_id': '107', 'name': 'Rohan', 'department': 'Finance', 'salary': '-20000'}: Salary must be a positive, finite number
+2026-12-14 19:08:16,277 - WARNING - Rejected record {'employee_id': '108', 'name': 'Divya', 'department': '', 'salary': '80000'}: department is missing
+2026-12-14 19:08:16,277 - INFO - Valid records: 0
+2026-12-14 19:08:16,277 - INFO - Rejected records: 5
+2026-12-14 19:08:16,277 - WARNING - No Valid records to transform
+2026-12-14 19:08:16,277 - INFO - Clean data written to phase_01_project/clean_data.csv
+2026-12-14 19:08:16,277 - INFO - Summary report written to phase_01_project/summary.json
+2026-12-14 19:08:16,277 - INFO - Data pipeline completed successfully

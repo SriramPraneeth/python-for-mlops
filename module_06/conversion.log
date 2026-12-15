@@ -1,0 +1,11 @@
+2026-12-14 10:36:07,011 - INFO -  Successfully converted 10 to 10.0
+2026-12-14 10:36:07,011 - INFO -  Successfully converted 25.5 to 25.5
+2026-12-14 10:36:07,011 - WARNING - Value Skipped
+2026-12-14 10:36:07,011 - ERROR -  Failed to convert None: float() argument must be a string or a real number, not 'NoneType' 
+2026-12-14 10:36:07,011 - ERROR -  Failed to convert abc: could not convert string to float: 'abc' 
+2026-12-14 10:36:07,011 - INFO -  Successfully converted 3.14 to 3.14
+2026-12-14 10:36:07,011 - ERROR -  Failed to convert {'value': 50}: float() argument must be a string or a real number, not 'dict' 
+2026-12-14 10:36:07,011 - INFO -  Successfully converted -12 to -12.0
+2026-12-14 10:36:07,011 - WARNING - Value Skipped
+2026-12-14 10:36:07,011 - ERROR -  Failed to convert : could not convert string to float: '' 
+2026-12-14 10:36:07,011 - INFO -  Successfully converted 0 to 0.0

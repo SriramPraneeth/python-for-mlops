@@ -1,0 +1,9 @@
+{
+    "total_records": 5,
+    "valid_records": 0,
+    "rejected_records": 5,
+    "success_rate": 0.0,
+    "minimum_salary": null,
+    "maximum_salary": null,
+    "average_salary": null
+}

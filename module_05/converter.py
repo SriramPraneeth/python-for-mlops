@@ -14,10 +14,8 @@ input_extension = input_path.suffix.lower()
 output_extension = output_path.suffix.lower()
 
 with open(input_path, "r", encoding="utf-8") as file:
-
     if input_extension == ".json":
         data = json.load(file)
-
     elif input_extension in (".yaml", ".yml"):
         data = yaml.safe_load(file)
 
