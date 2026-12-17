@@ -1,0 +1,10 @@
+employee_id,name,department,salary
+101,  rahul  ,  IT  ,50000
+102, PRIYA , hr ,75000
+103,arjun,Finance,100000
+104,Sneha,Finance,
+105,Vikram,HR,abc
+101,Rahul,IT,50000
+106,,IT,65000
+107,Rohan,Finance,-20000
+108,Divya,,80000

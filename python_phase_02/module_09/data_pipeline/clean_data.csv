@@ -1,0 +1,4 @@
+employee_id,name,department,salary,normalized_salary
+101,Rahul,IT,50000.0,0.0
+102,Priya,HR,75000.0,0.5
+103,Arjun,FINANCE,100000.0,1.0

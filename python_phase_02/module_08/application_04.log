@@ -1,0 +1,6 @@
+{"level": "INFO", "message": "Application started"}
+{"level": "ERROR", "message": "Database connection failed"}
+{"level": "WARNING", "message": "Memory usage is high"}
+{"level": "ERROR", "message": "Model training failed"}
+{"level": "INFO", "message": "Data loaded successfully"}
+{"level": "ERROR", "message": "API request timed out"}

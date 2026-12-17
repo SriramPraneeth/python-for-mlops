@@ -1,0 +1,9 @@
+{
+    "total_records": 9,
+    "valid_records": 3,
+    "rejected_records": 6,
+    "success_rate": 33.33,
+    "minimum_salary": 50000.0,
+    "maximum_salary": 100000.0,
+    "average_salary": 75000.0
+}
