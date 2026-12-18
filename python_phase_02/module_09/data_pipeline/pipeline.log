@@ -1,17 +1,17 @@
-2026-12-16 19:27:13,152 - INFO - Data pipeline started
-2026-12-16 19:27:13,152 - INFO - Loaded 9 records
-2026-12-16 19:27:13,152 - INFO - Validated employee 101
-2026-12-16 19:27:13,152 - INFO - Validated employee 102
-2026-12-16 19:27:13,152 - INFO - Validated employee 103
-2026-12-16 19:27:13,152 - WARNING - Rejected record {'employee_id': '104', 'name': 'Sneha', 'department': 'Finance', 'salary': ''}: salary is missing
-2026-12-16 19:27:13,152 - WARNING - Rejected record {'employee_id': '105', 'name': 'Vikram', 'department': 'HR', 'salary': 'abc'}: could not convert string to float: 'abc'
-2026-12-16 19:27:13,152 - WARNING - Rejected record {'employee_id': '101', 'name': 'Rahul', 'department': 'IT', 'salary': '50000'}: Duplicate employee ID
-2026-12-16 19:27:13,152 - WARNING - Rejected record {'employee_id': '106', 'name': '', 'department': 'IT', 'salary': '65000'}: name is missing
-2026-12-16 19:27:13,152 - WARNING - Rejected record {'employee_id': '107', 'name': 'Rohan', 'department': 'Finance', 'salary': '-20000'}: Salary must be a positive, finite number
-2026-12-16 19:27:13,152 - WARNING - Rejected record {'employee_id': '108', 'name': 'Divya', 'department': '', 'salary': '80000'}: department is missing
-2026-12-16 19:27:13,152 - INFO - Valid records: 3
-2026-12-16 19:27:13,152 - INFO - Rejected records: 6
-2026-12-16 19:27:13,152 - INFO - Transformed 3 records
-2026-12-16 19:27:13,152 - INFO - Clean data written to /Users/srirampraneeth/Desktop/Mlops/python-for-mlops/python_phase_02/module_09/data_pipeline/clean_data.csv
-2026-12-16 19:27:13,153 - INFO - Summary report written to /Users/srirampraneeth/Desktop/Mlops/python-for-mlops/python_phase_02/module_09/data_pipeline/summary.json
-2026-12-16 19:27:13,153 - INFO - Data pipeline completed successfully
+2026-12-17 13:29:15,989 - INFO - Data pipeline started
+2026-12-17 13:29:15,989 - INFO - Loaded 9 records
+2026-12-17 13:29:15,989 - INFO - Validated employee 101
+2026-12-17 13:29:15,989 - INFO - Validated employee 102
+2026-12-17 13:29:15,989 - INFO - Validated employee 103
+2026-12-17 13:29:15,989 - WARNING - Rejected record {'employee_id': '104', 'name': 'Sneha', 'department': 'Finance', 'salary': ''}: salary is missing
+2026-12-17 13:29:15,989 - WARNING - Rejected record {'employee_id': '105', 'name': 'Vikram', 'department': 'HR', 'salary': 'abc'}: could not convert string to float: 'abc'
+2026-12-17 13:29:15,989 - WARNING - Rejected record {'employee_id': '101', 'name': 'Rahul', 'department': 'IT', 'salary': '50000'}: Duplicate employee ID
+2026-12-17 13:29:15,989 - WARNING - Rejected record {'employee_id': '106', 'name': '', 'department': 'IT', 'salary': '65000'}: name is missing
+2026-12-17 13:29:15,989 - WARNING - Rejected record {'employee_id': '107', 'name': 'Rohan', 'department': 'Finance', 'salary': '-20000'}: Salary must be a positive, finite number
+2026-12-17 13:29:15,989 - WARNING - Rejected record {'employee_id': '108', 'name': 'Divya', 'department': '', 'salary': '80000'}: department is missing
+2026-12-17 13:29:15,989 - INFO - Valid records: 3
+2026-12-17 13:29:15,989 - INFO - Rejected records: 6
+2026-12-17 13:29:15,989 - INFO - Transformed 3 records
+2026-12-17 13:29:15,989 - INFO - Clean data written to /Users/srirampraneeth/Desktop/Mlops/python-for-mlops/python_phase_02/module_09/data_pipeline/clean_data.csv
+2026-12-17 13:29:15,989 - INFO - Summary report written to /Users/srirampraneeth/Desktop/Mlops/python-for-mlops/python_phase_02/module_09/data_pipeline/summary.json
+2026-12-17 13:29:15,989 - INFO - Data pipeline completed successfully

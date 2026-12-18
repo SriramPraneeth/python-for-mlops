@@ -37,8 +37,7 @@ def factorial(n):
     return result
 
 
-if __name__ == "__main__":
-    print(is_prime(17))
-    print(gcd(48, 18))
-    print(lcm(4, 6))
-    print(factorial(5))
+print(is_prime(17))
+print(gcd(48, 18))
+print(lcm(4, 6))
+print(factorial(5))

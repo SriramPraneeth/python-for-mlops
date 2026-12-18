@@ -1,10 +1,13 @@
 def encrypt(text, shift):
     result = ""
     for word in text:
-        new_position=((ord(word) -ord("a")+shift)%26)
-        char = chr(new_position+ord("a"))
-        
-        result+=char
+        if "a" <= word <= "z":
+            new_position=((ord(word) -ord("a")+shift)%26)
+            char = chr(new_position+ord("a"))
+            
+            result+=char
+        else:
+            result += word
         # print(chr((ord(word) -ord("a")+shift)%26))
     # Implement encryption logic
 
