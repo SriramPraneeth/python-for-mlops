@@ -2,7 +2,7 @@ class Config:
 
     def __init__(self, learning_rate, batch_size, epochs):
         self.learning_rate = learning_rate
-        self.batch_size=batch_size
+        self.batch_size = batch_size
         self.epochs = epochs
 
     @property
@@ -11,9 +11,10 @@ class Config:
 
     @learning_rate.setter
     def learning_rate(self, value):
-        if type(value) not in (int,float) or not 0<value<1:
+        if type(value) not in (int, float) or not 0 < value < 1:
             raise ValueError(" Learning rate must be between 0 and 1")
         self._learning_rate = value
+
     @property
     def batch_size(self):
         return self._batch_size

@@ -12,7 +12,7 @@ class SlidingWindow:
     def __next__(self):
         if self.index + self.window_size > len(self.data):
             raise StopIteration
-        window = self.data[self.index:self.index + self.window_size]
+        window = self.data[self.index : self.index + self.window_size]
         self.index += 1
         return window
 

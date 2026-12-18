@@ -1,13 +1,6 @@
-matrix_a = [
-    [1, 2, 3],
-    [4, 5, 6]
-]
+matrix_a = [[1, 2, 3], [4, 5, 6]]
 
-matrix_b = [
-    [7, 8],
-    [9, 10],
-    [11, 12]
-]
+matrix_b = [[7, 8], [9, 10], [11, 12]]
 
 
 def matrix_multiplication(matrix_a, matrix_b):
@@ -28,5 +21,6 @@ def matrix_multiplication(matrix_a, matrix_b):
                 result[i][j] += matrix_a[i][k] * matrix_b[k][j]
 
     return result
+
 
 print(matrix_multiplication(matrix_a, matrix_b))

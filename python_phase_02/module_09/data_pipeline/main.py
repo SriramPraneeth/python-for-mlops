@@ -1,12 +1,7 @@
 import csv
 import logging
 
-from .config import (
-    INPUT_FILE,
-    OUTPUT_FILE,
-    SUMMARY_FILE,
-    LOG_FILE
-)
+from .config import INPUT_FILE, OUTPUT_FILE, SUMMARY_FILE, LOG_FILE
 
 from .utils import (
     read_data,
@@ -14,7 +9,7 @@ from .utils import (
     transform_data,
     write_clean_data,
     write_summary,
-    PipelineError
+    PipelineError,
 )
 
 
@@ -26,13 +21,9 @@ def main():
             level=logging.INFO,
             format="%(asctime)s - %(levelname)s - %(message)s",
             handlers=[
-                logging.FileHandler(
-                    LOG_FILE,
-                    mode="w",
-                    encoding="utf-8"
-                ),
-                logging.StreamHandler()
-            ]
+                logging.FileHandler(LOG_FILE, mode="w", encoding="utf-8"),
+                logging.StreamHandler(),
+            ],
         )
 
         logging.info("Data pipeline started")
@@ -45,11 +36,7 @@ def main():
         print(clean_rows)
         write_clean_data(clean_rows, OUTPUT_FILE)
 
-        write_summary(
-            clean_rows,
-            rejected_rows,
-            SUMMARY_FILE
-        )
+        write_summary(clean_rows, rejected_rows, SUMMARY_FILE)
 
         logging.info("Data pipeline completed successfully")
 

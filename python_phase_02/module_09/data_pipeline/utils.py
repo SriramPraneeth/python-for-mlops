@@ -18,9 +18,7 @@ def read_data(file_path):
         with open(file_path, "r", newline="", encoding="utf-8") as file:
             reader = csv.DictReader(file)
 
-            required_columns = {
-                "employee_id", "name", "department", "salary"
-            }
+            required_columns = {"employee_id", "name", "department", "salary"}
 
             if not required_columns.issubset(reader.fieldnames or []):
                 raise PipelineError("Required CSV columns are missing")
@@ -41,12 +39,7 @@ def validate_data(rows):
     rejected_rows = []
     seen_ids = set()
 
-    required_fields = [
-        "employee_id",
-        "name",
-        "department",
-        "salary"
-    ]
+    required_fields = ["employee_id", "name", "department", "salary"]
 
     for row in rows:
 
@@ -63,9 +56,7 @@ def validate_data(rows):
                 raise DataValidationError("Employee ID must be positive")
 
             if not math.isfinite(salary) or salary <= 0:
-                raise DataValidationError(
-                    "Salary must be a positive, finite number"
-                )
+                raise DataValidationError("Salary must be a positive, finite number")
 
             if employee_id in seen_ids:
                 raise DataValidationError("Duplicate employee ID")
@@ -110,10 +101,7 @@ def transform_data(valid_rows):
             row["normalized_salary"] = 0.0
 
         else:
-            normalized_salary = (
-                (row["salary"] - min_salary)
-                / (max_salary - min_salary)
-            )
+            normalized_salary = (row["salary"] - min_salary) / (max_salary - min_salary)
 
             row["normalized_salary"] = round(normalized_salary, 4)
 
@@ -124,21 +112,11 @@ def transform_data(valid_rows):
 
 def write_clean_data(rows, file_path):
 
-    fieldnames = [
-        "employee_id",
-        "name",
-        "department",
-        "salary",
-        "normalized_salary"
-    ]
+    fieldnames = ["employee_id", "name", "department", "salary", "normalized_salary"]
 
     with open(file_path, "w", newline="", encoding="utf-8") as file:
 
-        writer = csv.DictWriter(
-            file,
-            fieldnames=fieldnames,
-            extrasaction="ignore"
-        )
+        writer = csv.DictWriter(file, fieldnames=fieldnames, extrasaction="ignore")
 
         writer.writeheader()
         writer.writerows(rows)
@@ -156,18 +134,12 @@ def write_summary(valid_rows, rejected_rows, file_path):
         "total_records": total_records,
         "valid_records": len(valid_rows),
         "rejected_records": len(rejected_rows),
-
-        "success_rate": round(
-            len(valid_rows) / total_records * 100, 2
-        ) if total_records else 0.0,
-
+        "success_rate": (
+            round(len(valid_rows) / total_records * 100, 2) if total_records else 0.0
+        ),
         "minimum_salary": min(salaries) if salaries else None,
-
         "maximum_salary": max(salaries) if salaries else None,
-
-        "average_salary": round(
-            sum(salaries) / len(salaries), 2
-        ) if salaries else None
+        "average_salary": round(sum(salaries) / len(salaries), 2) if salaries else None,
     }
 
     with open(file_path, "w", encoding="utf-8") as file:

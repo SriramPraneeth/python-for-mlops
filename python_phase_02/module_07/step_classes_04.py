@@ -13,4 +13,4 @@ class TransformStep:
 class ValidateStep:
 
     def run(self, data):
-        return [val for val in data if val>0]
+        return [val for val in data if val > 0]

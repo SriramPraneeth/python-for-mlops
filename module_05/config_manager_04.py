@@ -4,12 +4,7 @@ from pathlib import Path
 
 config_path = Path("module_05/config.json")
 
-defaults = {
-    "host": "localhost",
-    "port": 8080,
-    "database": "claims_db",
-    "debug": False
-}
+defaults = {"host": "localhost", "port": 8080, "database": "claims_db", "debug": False}
 
 if len(sys.argv) != 3:
     sys.exit("Usage: python module_05/config_manager.py <key> <value>")

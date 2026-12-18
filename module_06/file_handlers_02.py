@@ -9,6 +9,7 @@ def safe_file_reader(file_path):
     except UnicodeDecodeError:
         return "Error: Unable to decode the file using UTF-8."
 
+
 print(safe_file_reader("module_06/sample.txt"))
 print(safe_file_reader("module_06/missing.txt"))
 print(safe_file_reader("module_06/restricted.txt"))

@@ -1,6 +1,6 @@
-def safe_division(a,b):
+def safe_division(a, b):
     try:
-        return a/b
+        return a / b
     except ZeroDivisionError:
         return " Divisor number can't be Zero please enter a Non Zero number"
     except TypeError:

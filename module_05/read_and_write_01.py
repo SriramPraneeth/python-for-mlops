@@ -8,7 +8,5 @@ sorted_words = sorted(freq.items(), key=lambda item: item[1], reverse=True)
 
 
 with open("module_05/output_01.txt", "w", encoding="utf-8") as file:
-    for word,count in sorted_words:
+    for word, count in sorted_words:
         file.write(f"{word}: {count}\n")
-
-    

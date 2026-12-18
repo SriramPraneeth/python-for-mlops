@@ -5,11 +5,7 @@ from step_classes_04 import CleanStep, TransformStep, ValidateStep
 def main():
 
     data = [" 50000 ", "75000", "", " -1000 ", "90000"]
-    steps = [
-        CleanStep(),
-        TransformStep(),
-        ValidateStep()
-    ]
+    steps = [CleanStep(), TransformStep(), ValidateStep()]
     pipeline = Pipeline(steps)
     print(f"Original data: {data}")
     result = pipeline.run(data)

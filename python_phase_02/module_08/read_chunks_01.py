@@ -3,6 +3,7 @@
 #     for i in range(100000):
 #         file.write(f"Record {i}: Python is used for MLOps pipelines.\n")
 
+
 def read_in_chunks(filepath, chunk_size=1024):
     if chunk_size <= 0:
         raise ValueError("Chunk size must be positive")
@@ -12,6 +13,7 @@ def read_in_chunks(filepath, chunk_size=1024):
             if not chunk:
                 break
             yield chunk
+
 
 if __name__ == "__main__":
 

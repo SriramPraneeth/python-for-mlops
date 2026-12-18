@@ -1,11 +1,9 @@
-
-
 def flatten(numbers):
     result = []
 
     for d in numbers:
 
-        if(isinstance(d, list)):
+        if isinstance(d, list):
             result.extend(flatten(d))
         else:
             result.append(d)

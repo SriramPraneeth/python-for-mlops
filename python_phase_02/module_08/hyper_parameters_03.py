@@ -3,7 +3,7 @@ from itertools import product
 hyperparameters = {
     "lr": [0.01, 0.001],
     "batch_size": [32, 64],
-    "optimizer": ["adam", "sgd"]
+    "optimizer": ["adam", "sgd"],
 }
 combinations = product(*hyperparameters.values())
 

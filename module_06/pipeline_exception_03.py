@@ -1,14 +1,18 @@
 class PipelineError(Exception):
     pass
 
+
 class DataValidationError(PipelineError):
     pass
+
 
 class TransformationError(PipelineError):
     pass
 
+
 class LoadError(PipelineError):
     pass
+
 
 def run_pipeline(valid_data, transform_success, load_success):
     if not valid_data:
@@ -19,11 +23,12 @@ def run_pipeline(valid_data, transform_success, load_success):
         raise LoadError("Data loading failed")
     return "Pipeline completed successfully"
 
+
 test_cases = [
     (True, True, True),
     (False, True, True),
     (True, False, True),
-    (True, True, False)
+    (True, True, False),
 ]
 
 for case in test_cases:

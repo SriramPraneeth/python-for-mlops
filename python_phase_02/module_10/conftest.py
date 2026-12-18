@@ -2,13 +2,10 @@ import pytest
 import tempfile
 from pathlib import Path
 
+
 @pytest.fixture
 def sample_config():
-    return {
-        "learning_rate": 0.01,
-        "batch_size": 32,
-        "epochs":100
-    }
+    return {"learning_rate": 0.01, "batch_size": 32, "epochs": 100}
 
 
 @pytest.fixture
@@ -21,6 +18,7 @@ def sample_csv_file(tmp_path):
         file.write("Priya,HR,60000\n")
 
     return file_path
+
 
 @pytest.fixture
 def temp_directory():

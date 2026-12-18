@@ -4,8 +4,6 @@ def display_details(**kwargs):
         print(f"{key:<20}: {value}")
 
 
-display_details(host="localhost",
-    port=8080,
-    database="claims_db",
-    debug=True,
-    max_connections=100)
+display_details(
+    host="localhost", port=8080, database="claims_db", debug=True, max_connections=100
+)

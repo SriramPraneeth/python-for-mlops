@@ -8,13 +8,13 @@ while True:
     print("4. Quit")
 
     choice = int(input("Enter your choice: "))
-    if choice ==1:
+    if choice == 1:
         item = input(" Please enter the item you want to add !!!")
         items.append(item)
         print(" Item Added")
-    elif choice ==2:
+    elif choice == 2:
         print(" Avaiable Items: ")
-        for i,item in enumerate(items):
+        for i, item in enumerate(items):
             print(f" {i+1}. {item}")
     elif choice == 3:
         item = input(" Please enter the item you want to add !!!")
@@ -23,7 +23,7 @@ while True:
             print(" Item has been removed")
         else:
             print("Item not found")
-    elif choice ==4:
+    elif choice == 4:
         break
     else:
         print(" Please print Valid Options")

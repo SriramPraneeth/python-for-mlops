@@ -1,28 +1,32 @@
 from datetime import datetime
-from typing import  Dict
+from typing import Dict
+
 
 class Model:
-    def __init__(self, name:str , version:str, metrics:Dict[str,float])-> None:
+    def __init__(self, name: str, version: str, metrics: Dict[str, float]) -> None:
         self.name = name
         self.version = version
         self.metrics = metrics.copy()
         self.created_at = datetime.now()
 
-    def update_metrics(self,new_metrics:Dict[str,float]) -> None:
+    def update_metrics(self, new_metrics: Dict[str, float]) -> None:
         for key, value in new_metrics.items():
             self.metrics[key] = value
-    def is_better_than(self, other_model:"Model", metric_name:str)->bool:
+
+    def is_better_than(self, other_model: "Model", metric_name: str) -> bool:
         if self.metrics[metric_name] > other_model.metrics[metric_name]:
             return True
         else:
             return False
-    def __str__(self)->str:
+
+    def __str__(self) -> str:
         return (
             f"Model: {self.name}\n"
             f"Version: {self.version}\n"
             f"Metrics: {self.metrics}\n"
             f"Created at: {self.created_at}"
         )
+
     def __eq__(self, other: object) -> bool:
         if not isinstance(other, Model):
             return NotImplemented
@@ -35,7 +39,7 @@ class Model:
 
         return self.metrics["accuracy"] < other.metrics["accuracy"]
 
-    def __hash__(self)-> int:
+    def __hash__(self) -> int:
         return hash((self.name, self.version))
 
 
@@ -60,9 +64,6 @@ if __name__ == "__main__":
         print(model.version, model.metrics["accuracy"])
 
     # Objects as dictionary keys
-    deployments = {
-        model1: "Production",
-        model2: "Testing"
-    }
+    deployments = {model1: "Production", model2: "Testing"}
 
     print(deployments[model4])

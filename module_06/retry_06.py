@@ -3,9 +3,10 @@ import time
 import logging
 
 logging.basicConfig(
-    level=logging.INFO,
-    format="%(asctime)s - %(levelname)s - %(message)s"
+    level=logging.INFO, format="%(asctime)s - %(levelname)s - %(message)s"
 )
+
+
 def unreliable_function():
     if random.random() < 0.7:
         raise ConnectionError("Connection failed")

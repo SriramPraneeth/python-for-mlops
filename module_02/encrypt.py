@@ -2,10 +2,10 @@ def encrypt(text, shift):
     result = ""
     for word in text:
         if "a" <= word <= "z":
-            new_position=((ord(word) -ord("a")+shift)%26)
-            char = chr(new_position+ord("a"))
-            
-            result+=char
+            new_position = (ord(word) - ord("a") + shift) % 26
+            char = chr(new_position + ord("a"))
+
+            result += char
         else:
             result += word
         # print(chr((ord(word) -ord("a")+shift)%26))
@@ -16,10 +16,11 @@ def encrypt(text, shift):
 
 def decrypt(text, shift):
     # Implement decryption logic
-    return encrypt(text ,(shift*-1))
+    return encrypt(text, (shift * -1))
 
-text = 'hello'
-encryted_text=encrypt(text,3)
+
+text = "hello"
+encryted_text = encrypt(text, 3)
 
 print(encryted_text)
-print(decrypt(encryted_text,3))
+print(decrypt(encryted_text, 3))

@@ -2,12 +2,13 @@ def sentance_analyzer(sentence):
     words = sentence.split()
 
     max_word = None
-    max_length =0
+    max_length = 0
     for word in words:
-        if len(word)>max_length:
-            max_word , max_length = word, len(word)
+        if len(word) > max_length:
+            max_word, max_length = word, len(word)
 
     return len(words), len(set(words)), max_word
+
 
 sentence = " Hi welcome to the Second module in the Python Training"
 total, unique, largest_word = sentance_analyzer(sentence)

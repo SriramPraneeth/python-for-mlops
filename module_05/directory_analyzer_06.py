@@ -10,10 +10,7 @@ for path in directory.rglob("*"):
         extension = path.suffix.lower()
         size = path.stat().st_size
         if extension not in report:
-            report[extension] = {
-                "count": 0,
-                "total_size": 0
-            }
+            report[extension] = {"count": 0, "total_size": 0}
         report[extension]["count"] += 1
         report[extension]["total_size"] += size
         if size > largest_size:
@@ -22,7 +19,9 @@ for path in directory.rglob("*"):
 print("File Extension Report:")
 
 for extension, details in report.items():
-    print(f"{extension}: Count = {details['count']}, Total Size = {details['total_size']} bytes")
+    print(
+        f"{extension}: Count = {details['count']}, Total Size = {details['total_size']} bytes"
+    )
 
 if largest_file is not None:
     print(f"\nLargest file: {largest_file}")
