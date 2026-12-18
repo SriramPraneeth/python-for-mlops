@@ -1,20 +1,20 @@
-from model_01 import Model
-
+from model_01 import Model, Optional
+from typing import List
 
 class Experiment:
 
-    def __init__(self):
-        self.models = []
-    def add_model(self, model):
+    def __init__(self)-> None:
+        self.models: List[Model] = []
+    def add_model(self, model: "Model")-> None:
         self.models.append(model)
-    def best_model(self, metric_name):
+    def best_model(self, metric_name:str)->Optional[Model]:
         if not self.models:
             return None
         return max(
             self.models,
             key=lambda model: model.metrics[metric_name]
         )
-    def summary(self):
+    def summary(self)->str:
         return "\n\n".join(str(model) for model in self.models)
 
 model1 = Model(

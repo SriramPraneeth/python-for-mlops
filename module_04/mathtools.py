@@ -1,4 +1,4 @@
-def is_prime(n):
+def is_prime(n:int) ->bool:
     if n < 2:
         return False
 
@@ -9,7 +9,7 @@ def is_prime(n):
     return True
 
 
-def gcd(a, b):
+def gcd(a:int, b:int)->int:
     a, b = abs(a), abs(b)
 
     while b != 0:
@@ -18,14 +18,14 @@ def gcd(a, b):
     return a
 
 
-def lcm(a, b):
+def lcm(a: int, b:int) -> int:
     if a == 0 or b == 0:
         return 0
 
     return abs(a * b) // gcd(a, b)
 
 
-def factorial(n):
+def factorial(n:int)-> int:
     if n < 0:
         raise ValueError("please provide positive number")
 

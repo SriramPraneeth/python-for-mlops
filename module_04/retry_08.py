@@ -11,7 +11,7 @@ def retry(n=3, delay =1):
                     return func(*args, **kwargs)
 
                 except Exception as e:
-                    print(f" Attempt {attempt} failed")
+                    print(f" Attempt {attempt} failed with {e}")
 
                     if attempt ==n:
                         raise

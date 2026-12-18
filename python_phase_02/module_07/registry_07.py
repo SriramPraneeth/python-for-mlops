@@ -1,22 +1,22 @@
 from model_06 import Model
-
+from typing import Dict, Tuple , Optional , List
 
 class Registry:
-    def __init__(self):
-        self.models = {}
-    def register(self, model):
+    def __init__(self)->None:
+        self.models: Dict[Tuple[str, str], Model]  = {}
+    def register(self, model:"Model")-> None:
         key = (model.name, model.version)
         if key in self.models:
             raise ValueError("Model version already registered")
         self.models[key] = model
         print(f"Registered: {model.name} - {model.version}")
 
-    def get(self, name, version):
+    def get(self, name:str, version:str)->Optional[Model]:
         key = (name, version)
         return self.models.get(key)
-    def list_all(self):
+    def list_all(self) ->  List[Model]:
         return list(self.models.values())
-    def delete(self, name, version):
+    def delete(self, name: str, version: str) -> None:
         key = (name, version)
         if key in self.models:
             del self.models[key]

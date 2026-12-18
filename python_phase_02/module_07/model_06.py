@@ -1,40 +1,41 @@
 from datetime import datetime
+from typing import  Dict
 
 class Model:
-    def __init__(self, name , version, metrics):
+    def __init__(self, name:str , version:str, metrics:Dict[str,float])-> None:
         self.name = name
         self.version = version
         self.metrics = metrics.copy()
         self.created_at = datetime.now()
 
-    def update_metrics(self,new_metrics):
+    def update_metrics(self,new_metrics:Dict[str,float]) -> None:
         for key, value in new_metrics.items():
             self.metrics[key] = value
-    def is_better_than(self, other_model, metric_name):
+    def is_better_than(self, other_model:"Model", metric_name:str)->bool:
         if self.metrics[metric_name] > other_model.metrics[metric_name]:
             return True
         else:
             return False
-    def __str__(self):
+    def __str__(self)->str:
         return (
             f"Model: {self.name}\n"
             f"Version: {self.version}\n"
             f"Metrics: {self.metrics}\n"
             f"Created at: {self.created_at}"
         )
-    def __eq__(self, other):
+    def __eq__(self, other: object) -> bool:
         if not isinstance(other, Model):
             return NotImplemented
 
         return self.name == other.name and self.version == other.version
 
-    def __lt__(self, other):
+    def __lt__(self, other: "Model") -> bool:
         if not isinstance(other, Model):
             return NotImplemented
 
         return self.metrics["accuracy"] < other.metrics["accuracy"]
 
-    def __hash__(self):
+    def __hash__(self)-> int:
         return hash((self.name, self.version))
 
 

@@ -29,7 +29,7 @@ def load_config(file_path):
     for key, expected_type in expected_types.items():
         if key not in config:
             raise MissingKeyError(f"Required key '{key}' is missing")
-        if type(config[key]) != expected_type:
+        if not isinstance(config[key], expected_type):
             raise InvalidTypeError(
                 f"'{key}' must be of type {expected_type.__name__}"
             )

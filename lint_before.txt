@@ -1,0 +1,24 @@
+F841 [*] Local variable `e` is assigned to but never used
+  --> module_04/retry_08.py:13:37
+   |
+11 |                     return func(*args, **kwargs)
+12 |
+13 |                 except Exception as e:
+   |                                     ^
+14 |                     print(f" Attempt {attempt} failed")
+   |
+help: Remove assignment to unused variable `e`
+
+E721 Use `is` and `is not` for type comparisons, or `isinstance()` for isinstance checks
+  --> module_06/config_loader.py:32:12
+   |
+30 |         if key not in config:
+31 |             raise MissingKeyError(f"Required key '{key}' is missing")
+32 |         if type(config[key]) != expected_type:
+   |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+33 |             raise InvalidTypeError(
+34 |                 f"'{key}' must be of type {expected_type.__name__}"
+   |
+
+Found 2 errors.
+[*] 1 fixable with the `--fix` option.

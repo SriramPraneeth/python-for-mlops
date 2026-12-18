@@ -1,0 +1,25 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.9.6, pytest-8.4.2, pluggy-1.6.0
+rootdir: /Users/srirampraneeth/Desktop/Mlops/python-for-mlops
+plugins: cov-7.1.0
+collected 26 items
+
+python_phase_02/module_10/test_mathtools.py ..........................   [100%]
+
+================================ tests coverage ================================
+_______________ coverage: platform darwin, python 3.9.6-final-0 ________________
+
+Name                              Stmts   Miss  Cover   Missing
+---------------------------------------------------------------
+module_04/flatten_list_07.py          9      9     0%   3-18
+module_04/higher_function_05.py       7      7     0%   1-8
+module_04/main.py                     6      6     0%   1-8
+module_04/mathtools.py               27      0   100%
+module_04/printer_03.py               5      5     0%   1-7
+module_04/retry_08.py                24     24     0%   1-31
+module_04/sum_numbers_02.py          18     18     0%   1-28
+module_04/text_analyzer.py            9      9     0%   1-22
+module_04/word_frequency_06.py       11     11     0%   1-33
+---------------------------------------------------------------
+TOTAL                               116     89    23%
+============================== 26 passed in 0.04s ==============================

@@ -40,3 +40,8 @@ def test_invalid_epochs(epochs):
     with pytest.raises(ValueError):
         Config(0.01, 32, epochs)
 
+def test_sample_config(sample_config):
+    config = Config(**sample_config)
+    assert config.learning_rate == 0.01
+    assert config.batch_size == 32
+    assert config.epochs == 100
