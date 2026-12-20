@@ -1,0 +1,38 @@
+[
+    {
+        "name": "experiment_1",
+        "hyperparameters": {
+            "learning_rate": 0.01,
+            "batch_size": 32
+        },
+        "metrics": {
+            "accuracy": 0.92,
+            "precision": 0.89
+        },
+        "timestamp": "2026-12-19T17:21:06.187156"
+    },
+    {
+        "name": "experiment_1",
+        "hyperparameters": {
+            "learning_rate": 0.01,
+            "batch_size": 32
+        },
+        "metrics": {
+            "accuracy": 0.92,
+            "precision": 0.89
+        },
+        "timestamp": "2026-12-19T17:33:08.859066"
+    },
+    {
+        "name": "experiment_3",
+        "hyperparameters": {
+            "learning_rate": 0.005,
+            "batch_size": 128
+        },
+        "metrics": {
+            "accuracy": 0.97,
+            "precision": 0.93
+        },
+        "timestamp": "2026-12-20T16:06:48.006766"
+    }
+]

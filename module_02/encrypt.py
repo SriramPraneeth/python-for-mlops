@@ -1,4 +1,21 @@
 def encrypt(text, shift):
+    """Encrypt lowercase English letters using a Caesar cipher.
+
+    Args:
+        text (str): Original text to encrypt.
+        shift (int): Number of positions to shift each letter.
+
+    Returns:
+        str: Encrypted text with all other characters unchanged.
+
+    Raises:
+        TypeError: If text is not iterable or the shift cannot
+            be used in the character calculation.
+
+    Example:
+        >>> encrypt("hello", 3)
+        'khoor'
+    """
     result = ""
     for word in text:
         if "a" <= word <= "z":
