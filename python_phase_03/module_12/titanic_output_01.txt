@@ -1,0 +1,13 @@
+ Survival rate by class is 
+Pclass
+1    62.963
+2    47.283
+3    24.236
+Name: Survived, dtype: float64
+ Average Age by sex is 
+Sex
+female    27.92
+male      30.73
+Name: Age, dtype: float64
+Most common embarkation port is 
+S
