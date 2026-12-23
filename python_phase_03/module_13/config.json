@@ -1,0 +1,10 @@
+{
+    "urls": [
+        "https://www.google.com",
+        "https://api.github.com",
+        "https://jsonplaceholder.typicode.com/users",
+        "https://httpbin.org/status/200",
+        "https://httpbin.org/status/404",
+        "https://httpbin.org/status/500"
+    ]
+}

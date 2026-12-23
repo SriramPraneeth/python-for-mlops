@@ -1,0 +1,7 @@
+url,status_code,status,response_time_ms
+https://www.google.com,200,UP,137.88
+https://api.github.com,200,UP,69.4
+https://jsonplaceholder.typicode.com/users,200,UP,70.86
+https://httpbin.org/status/200,200,UP,88.85
+https://httpbin.org/status/404,404,DOWN,84.69
+https://httpbin.org/status/500,500,DOWN,91.66
