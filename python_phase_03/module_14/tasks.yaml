@@ -1,0 +1,20 @@
+tasks:
+  - name: task1
+    command: ["python", "task1.py"]
+    depends_on: ["task4"]
+
+  - name: task2
+    command: ["python", "task2.py"]
+    depends_on: ["task5"]
+
+  - name: task3
+    command: ["python", "task3.py"]
+    depends_on: []
+
+  - name: task4
+    command: ["python", "task4.py"]
+    depends_on: ["task2"]
+
+  - name: task5
+    command: ["python", "task5.py"]
+    depends_on: ["task3"]
